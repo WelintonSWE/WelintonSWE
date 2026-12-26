@@ -4,7 +4,6 @@
 
 ### Explorador del código | Backend Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?
 ---
 
 ### **Actualmente aprendiendo:**
